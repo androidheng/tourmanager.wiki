@@ -52,9 +52,25 @@ url:<%=basePath%>attractions/delete
 ### 审核信息者相关接口:  
 基本和发布信息者一样,修改和删除不用考虑status,目的地列表最后有个详情,点击弹出框内容是攻略最下方有两个按钮,审核通过(status:-1)和
 不通过(status:1),都是通过addOrUpdate接口操作只需id和status两个参数即可  
-
-
-
+## 管理用户者相关接口:
+### 用户列表:  
+url:<%=basePath%>user/search?key=?&page=?&limit=?  
+key(可选)用户名  
+### 评论列表:  
+url:<%=basePath%>user/search?key=?&page=?&limit=?  
+参数说明 key(可选) 景点名称  
+### 反馈列表:
+url:<%=basePath%>feedback/search?key=?&page=?&limit=?  
+参数说明 key(可选) 用户名称  
+### 消息列表: 
+url:<%=basePath%>message/search?key=?&page=?&limit=?  
+参数说明 key(可选)  
+### 添加或者修改  
+url:<%=basePath%>message/addOrUpdate
+参数(josn):{"content":""} 修改有id,添加无
+### 删除
+url:<%=basePath%>message/delete
+参数(josn):{"id":""}
 
 
 
