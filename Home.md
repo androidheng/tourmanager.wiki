@@ -31,9 +31,9 @@ url:<%=basePath%>strategy/search?citytype=?&key=?&status=?&page=?&limit=?
 参数说明:除page和limit为必须,其它参数都为可选 citytype和key(citytype为下拉列表固定 0国内,1 国外),status(0未审核,1已审核)  
 ### 增加或者更改目的地:  
 url:<%=basePath%>strategy/addOrUpdate  
-参数(json格式):{"city":"","logo","","citytype":"","startage":"","endage":"","content":""}  
+参数(json格式):{"city":"","logo","","citytype":"","startage":"","endage":"","content":"","introduction":""}  
 参数说明:city:城市名称,citytype(下拉列表固定 0国内,1 国外)，logo:上传图片后台返回的路径,startage和endage代表年龄范围,  
-        content:攻略(富文本)  id(修改有,添加无)  修改只能修改status为0的
+        introduction:城市简介(textarea就行),content:攻略(富文本)  id(修改有,添加无)  修改只能修改status为0的
 ### 目的地删除  
 url:<%=basePath%>strategy/delete  
 参数(json格式):{"id":""}  
